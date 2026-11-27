@@ -1,1 +1,48 @@
+body {
+  background-color: #e0f7fa; /* Cor de fundo da página */
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
 
+.container {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#bichinho {
+  font-size: 80px;
+  margin: 15px 0;
+}
+
+#contador {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+#btn-lanche {
+  background-color: #ff7043; /* Cor do botão */
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#btn-lanche:hover {
+  background-color: #f4511e;
+}
+
+#mensagem {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #2e7d32;
+}
